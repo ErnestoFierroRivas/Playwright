@@ -35,8 +35,10 @@ const config = {
 
     //headless es para mostar resultado en el navegador. Si es true no abre el navegador y si es false lo abre.
     headless: !!process.env.CI,
-    screenshot:'on',
-    trace:'on',//off o on
+    //screenshot:'on',
+    //trace:'on',//off o on
+    screenshot: 'only-on-failure',
+    trace: 'retain-on-failure', // opcional: guarda el trace solo si falla (antes tenías 'on')
   },
 };
 module.exports = config;
