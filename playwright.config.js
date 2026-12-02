@@ -39,6 +39,7 @@ const config = {
     //trace:'on',//off o on
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure', // opcional: guarda el trace solo si falla (antes tenías 'on')
+    
   },
 };
 module.exports = config;
