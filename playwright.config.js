@@ -5,6 +5,7 @@ const { trace } = require('node:console');
 const config = {
   testDir: './tests',
   testMatch: '**/*.spec.{js,ts}',
+  outputDir: 'capturas-error',
   retries: 0,
 
   //Tiempo maximo de ejecucion de las pruebas
