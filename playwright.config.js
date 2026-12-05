@@ -7,6 +7,7 @@ const config = {
   testMatch: '**/*.spec.{js,ts}',
   outputDir: 'capturas-error',
   retries: 0,
+  workers: process.env.CI ? 1 : undefined,
 
   //Tiempo maximo de ejecucion de las pruebas
   //Tienpo predeterminado de las pruebas
