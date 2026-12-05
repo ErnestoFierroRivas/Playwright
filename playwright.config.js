@@ -5,7 +5,9 @@ const { trace } = require('node:console');
 const config = {
   testDir: './tests',
   testMatch: '**/*.spec.{js,ts}',
+  outputDir: 'capturas-error',
   retries: 0,
+  workers: process.env.CI ? 1 : undefined,
 
   //Tiempo maximo de ejecucion de las pruebas
   //Tienpo predeterminado de las pruebas
@@ -39,7 +41,6 @@ const config = {
     //trace:'on',//off o on
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure', // opcional: guarda el trace solo si falla (antes tenías 'on')
-    
   },
 };
 module.exports = config;
