@@ -251,6 +251,7 @@ test('MT-T33 Add a product to the cart', async ({ page }) =>
     expect (response.orderId.includes(orderIdDetail)).toBeTruthy();
 });
 
+
 test.afterEach(async ({ page }) => {
     await page.waitForTimeout(2000);
 });
